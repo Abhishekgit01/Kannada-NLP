@@ -1,0 +1,34 @@
+# Kannada NLP News Classification - Requirements
+# Compatible with Google Colab free tier and local Python 3.8+
+
+# Core ML frameworks
+torch>=2.0.0
+transformers>=4.35.0
+datasets>=2.14.0
+
+# NLP utilities
+tokenizers>=0.14.0
+sentencepiece>=0.1.99
+
+# Machine learning
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.66.0
+requests>=2.31.0
+
+# Optional: For better Kannada font support
+# fonttools>=4.42.0
+
+# Development (optional)
+# jupyter>=1.0.0
+# ipywidgets>=8.0.0
+
+# Note: For Google Colab, most of these are pre-installed.
+# Run: pip install -r requirements.txt --upgrade
