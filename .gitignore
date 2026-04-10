@@ -1,0 +1,71 @@
+# Python stuff
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE stuff - I use VS Code mostly
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter notebooks (sometimes I experiment here)
+.ipynb_checkpoints/
+
+# Model checkpoints - these get HUGE
+# keeping them out of git, download from Drive instead
+*.bin
+*.safetensors
+results/*/best_model/
+results/*/checkpoint-*/
+
+# But keep the small json results
+!results/*/*.json
+!results/*/*.png
+!results/*/*.md
+
+# Logs
+*.log
+logs/
+
+# OS stuff
+.DS_Store
+Thumbs.db
+
+# Secrets - oops almost committed my HF token once
+.env
+.secrets
+*.token
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# My notes (personal, not for public)
+notes/
+scratch/
