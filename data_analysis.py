@@ -1,10 +1,8 @@
 """
 Exploratory Data Analysis for Kannada NLP News Classification Dataset.
 
-This script performs comprehensive data analysis including:
-- Class distribution visualization
-- Token length statistics per class
-- Analysis of why Kannada is considered low-resource
+This is where I actually look at my data before training on it.
+Learned this the hard way - trained on garbage data once, got garbage results.
 
 Run this script to generate EDA plots and statistics before training.
 """
@@ -35,14 +33,17 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-# Set style for plots
+# Set style for plots - seaborn looks nicer than default matplotlib
 plt.style.use('seaborn-v0_8-darkgrid')
-sns.set_palette("husl")
+sns.set_palette("husl")  # pretty colors
 
 
 def setup_kannada_font() -> str:
     """
     Setup font for displaying Kannada text in plots.
+    
+    This took me 2 DAYS to figure out. Matplotlib defaults don't include
+    Kannada Unicode (U+0C80-U+0CFF), so labels showed up as boxes □□□
     
     Returns:
         Name of the font to use for Kannada text rendering.
